@@ -189,7 +189,7 @@ Then:
 
 Claude queries `customer_client` on the MCC to enumerate sub-accounts, then runs a GAQL `SELECT metrics.cost_micros, metrics.conversions_value FROM customer WHERE segments.date DURING LAST_7_DAYS` against each. Real numbers come back.
 
-Don't run write operations against live spend until you've also wired up the safety harness (Google Sheet propose → second-AI review → human approve). The pattern is documented in the [Complete Guide post](https://www.nickbuilds.ai/blog/complete-guide-managing-google-and-meta-with-ai).
+Don't run write operations against live spend until you've also wired up the safety harness (Google Sheet propose → second-AI review → human approve). The pattern is documented in the [Complete Guide post](https://nickchristensen.co/blog/complete-guide-managing-google-and-meta-with-ai).
 
 ## Install as a Claude Code skill
 
